@@ -20,8 +20,8 @@ npm run build
 1. Umieść katalog `site` w docelowym repozytorium Git.
 2. Zaimportuj repozytorium w Vercel. Plik `vercel.json` wskazuje Next.js jako framework.
 3. W ustawieniach projektu ustaw katalog główny na `site`, jeżeli repozytorium zawiera inne katalogi.
-4. Po otrzymaniu domeny podmień `metadataBase` w `src/app/layout.tsx` na dokładny adres z `https://`.
-5. Podłącz domenę w Vercel i sprawdź produkcyjny adres przed publikacją.
+4. Domena serwisu to `foomiden.pro`; `metadataBase` w `src/app/layout.tsx` wskazuje na `https://foomiden.pro`.
+5. Podłącz domenę `foomiden.pro` w Vercel i sprawdź produkcyjny adres przed publikacją.
 
 ## Reklamy i dane użytkownika
 
